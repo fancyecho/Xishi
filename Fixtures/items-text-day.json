@@ -1,0 +1,18 @@
+[
+{"id":101,"type":"text","kind":"command","text":"npm run build","app":"终端","ago":"刚刚"},
+{"id":102,"type":"text","kind":"name","text":"张伟","app":"信息","ago":"1 分钟前"},
+{"id":103,"type":"text","kind":"date","text":"2026-12-24","app":"备忘录","ago":"3 分钟前"},
+{"id":104,"type":"text","kind":"command","text":"git rebase --continue","app":"终端","ago":"4 分钟前"},
+{"id":105,"type":"text","kind":"address","text":"上海市长宁区长宁路 1018 号 3 楼","app":"地图","ago":"9 分钟前"},
+{"id":106,"type":"text","kind":"prose","text":"展期定在二月十四日至三月三日。主视觉采用三个基本形，红、黄、蓝各占一块，标题压在左上角。印厂要求本周内确认尺寸与出血。","app":"文稿","ago":"12 分钟前"},
+{"id":107,"type":"text","kind":"email","text":"studio@example.com","app":"邮件","ago":"15 分钟前"},
+{"id":108,"type":"text","kind":"css","text":"width: 1470px","app":"Safari","ago":"15 分钟前"},
+{"id":109,"type":"code","lang":"sql","text":"select app, count(*)\nfrom items\nwhere created_at > now() - interval '7 days'\ngroup by app\norder by 2 desc;","app":"TablePlus","ago":"21 分钟前"},
+{"id":110,"type":"text","kind":"sentence","text":"好，那就周四下午三点，会议室换到 B12","app":"微信","ago":"26 分钟前"},
+{"id":111,"type":"text","kind":"otp","text":"482 913","app":"信息","ago":"31 分钟前"},
+{"id":112,"type":"link","text":"https://www.kunsthallebasel.ch/en/exhibitions/","title":"Exhibitions","app":"Safari","ago":"40 分钟前"},
+{"id":113,"type":"text","kind":"english-prose","text":"Please confirm the trim size and bleed by Friday. The printer closes on the 31st and will not take changes after that.","app":"邮件","ago":"48 分钟前"},
+{"id":114,"type":"text","kind":"word","text":"谢谢！","app":"微信","ago":"1 小时前"},
+{"id":115,"type":"text","kind":"version","text":"v2.4.1","app":"终端","ago":"1 小时前"},
+{"id":116,"type":"text","kind":"sentence","text":"东侧展墙实测三米零五","app":"文稿","ago":"1 小时前"}
+]

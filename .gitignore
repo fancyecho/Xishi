@@ -1,0 +1,9 @@
+.DS_Store
+build/
+.build/
+xcuserdata/
+.claude/
+# 工作笔记和早期概念稿，只留在本地
+docs/*
+!docs/images/
+!docs/releases/
