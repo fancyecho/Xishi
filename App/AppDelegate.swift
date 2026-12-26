@@ -348,17 +348,23 @@ enum Guide {
     }
 }
 
-/// 菜单栏图标：一张横幅，里面立着一根墨条。
+/// 菜单栏图标：和 App 图标同一个造型，两张错开叠放的卡片，前面那张落着半个太阳。
 @MainActor
 enum Glyph {
     static let menuBar: NSImage = {
         let image = NSImage(size: NSSize(width: 18, height: 18), flipped: false) { _ in
-            NSColor.black.setStroke()
-            NSColor.black.setFill()
-            let sheet = NSBezierPath(roundedRect: NSRect(x: 1.25, y: 4.25, width: 15.5, height: 9.5), xRadius: 2.2, yRadius: 2.2)
-            sheet.lineWidth = 1.3
-            sheet.stroke()
-            NSBezierPath(rect: NSRect(x: 5.5, y: 4.25, width: 4, height: 9.5)).fill()
+            guard let context = NSGraphicsContext.current?.cgContext else { return false }
+            let back = CGRect(x: 2, y: 5, width: 10, height: 11), front = CGRect(x: 6, y: 2, width: 10, height: 11)
+            let radius: CGFloat = 2.1, gap: CGFloat = 1.5
+            func card(_ rect: CGRect, _ radius: CGFloat) -> CGPath { CGPath(roundedRect: rect, cornerWidth: radius, cornerHeight: radius, transform: nil) }
+            // 太阳下面留 1pt 卡片底边：直接开到边上会被看成缺口。
+            let sun = CGMutablePath()
+            sun.addArc(center: CGPoint(x: front.midX, y: front.minY + 1), radius: 3.5, startAngle: 0, endAngle: .pi, clockwise: false)
+            sun.closeSubpath()
+            context.setFillColor(.black)
+            context.addPath(card(back, radius).subtracting(card(front.insetBy(dx: -gap, dy: -gap), radius + gap)))
+            context.addPath(card(front, radius).subtracting(sun))
+            context.fillPath()
             return true
         }
         image.isTemplate = true

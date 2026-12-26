@@ -1,9 +1,12 @@
 {
-  "fill" : { "solid" : "srgb:0.10588,0.20392,0.25882,1.00000" },
+  "fill-specializations" : [
+    { "value" : { "linear-gradient" : [ "srgb:0.18431,0.32549,0.38431,1.00000", "srgb:0.07059,0.15686,0.19608,1.00000" ], "orientation" : { "start" : { "x" : 0.5, "y" : 0 }, "stop" : { "x" : 0.5, "y" : 1 } } } },
+    { "appearance" : "dark", "value" : { "linear-gradient" : [ "srgb:0.18431,0.32549,0.38431,1.00000", "srgb:0.07059,0.15686,0.19608,1.00000" ], "orientation" : { "start" : { "x" : 0.5, "y" : 0 }, "stop" : { "x" : 0.5, "y" : 1 } } } }
+  ],
   "groups" : [
-    { "layers" : [ { "glass" : true, "image-name" : "card.svg", "name" : "card" } ], "shadow" : { "kind" : "neutral", "opacity" : 0.45 }, "translucency" : { "enabled" : true, "value" : 0.72 } },
-    { "layers" : [ { "glass" : false, "image-name" : "sun.png", "name" : "sun" } ], "shadow" : { "kind" : "none", "opacity" : 0 }, "translucency" : { "enabled" : false, "value" : 0.5 } },
-    { "layers" : [ { "glass" : false, "image-name" : "dusk.png", "name" : "dusk" } ], "shadow" : { "kind" : "none", "opacity" : 0 }, "translucency" : { "enabled" : false, "value" : 0.5 } }
+    { "name" : "sun", "layers" : [ { "fill-specializations" : [ { "appearance" : "tinted", "value" : { "linear-gradient" : [ "srgb:0.43922,0.43922,0.43922,1.00000", "srgb:0.18039,0.18039,0.18039,1.00000" ], "orientation" : { "start" : { "x" : 0.5, "y" : 0 }, "stop" : { "x" : 0.5, "y" : 1 } } } } ], "glass" : false, "image-name" : "sun.svg", "name" : "sun" } ], "shadow" : { "kind" : "none", "opacity" : 0 }, "specular" : false, "translucency" : { "enabled" : false, "value" : 0.5 } },
+    { "name" : "front", "layers" : [ { "fill-specializations" : [ { "appearance" : "dark", "value" : { "solid" : "srgb:0.98431,0.95294,0.89412,1.00000" } }, { "appearance" : "tinted", "value" : { "solid" : "srgb:1.00000,1.00000,1.00000,1.00000" } } ], "glass" : true, "image-name" : "front.svg", "name" : "front" } ], "shadow" : { "kind" : "neutral", "opacity" : 0.4 }, "translucency" : { "enabled" : false, "value" : 0.2 } },
+    { "name" : "back", "layers" : [ { "glass" : true, "image-name" : "back.svg", "name" : "back", "opacity" : 0.6 } ], "shadow" : { "kind" : "neutral", "opacity" : 0.25 }, "translucency" : { "enabled" : false, "value" : 0.2 } }
   ],
   "supported-platforms" : { "squares" : [ "macOS" ] }
 }
