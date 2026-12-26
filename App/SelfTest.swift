@@ -152,7 +152,8 @@ enum SelfTest {
         }
         await wait(300)
         for index in Set(order) {
-            let place = tide.restingPoint(of: index)
+            // 最右边那张可能只露出一截，中心在屏幕外：指针只到得了扫过的范围。
+            let rest = tide.restingPoint(of: index), place = CGPoint(x: min(rest.x, tide.trayFrame.maxX - 40), y: rest.y)
             point(at: place.x, place.y); await wait(200)
             if tide.selected != index || !tide.shownFrame(of: index).insetBy(dx: -4, dy: 0).contains(place) { outside += 1 }
         }
